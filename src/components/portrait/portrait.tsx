@@ -5,6 +5,8 @@ import shieldIcon from "../../assets/shield.svg";
 import { Iportrait } from "./models/portraitInterface";
 
 export default function Portrait({ life, sanity, mana, name, shield = 0, image }: Iportrait) {
+  document.title = `Guadiões - ${name}`;
+
   const [hasImage, setHasImage] = useState<File | null>(image || null);
   const [hasShield, sethasShield] = useState(false);
   const fileUploadRef = useRef<HTMLInputElement | null>(null);

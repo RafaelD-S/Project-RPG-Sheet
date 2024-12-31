@@ -57,7 +57,7 @@
     &__container {
       top: 25%;
       position: absolute;
-      transition: top 0.5s ease;
+      transition: top 0.5s ease-in-out;
     }
 
     &:hover {

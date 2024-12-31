@@ -1,0 +1,18 @@
+.combat {
+  color: #fff;
+
+  &__container {
+    justify-content: stretch;
+    display: grid;
+    grid-template-rows: 1fr 1.5fr;
+  }
+
+  &__damage {
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    height: 100%;
+    width: 100%;
+  }
+}

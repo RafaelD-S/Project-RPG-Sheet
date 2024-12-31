@@ -1,5 +1,5 @@
-import Aside from "./components/aside/aside";
 import Character from "./components/character/character";
+import Combat from "./components/combat/combat";
 import "./style/globalStyle.scss";
 
 function App() {
@@ -8,7 +8,7 @@ function App() {
       <Character />
       <p></p>
       <p></p>
-      <Aside></Aside>
+      <Combat />
     </main>
   );
 }

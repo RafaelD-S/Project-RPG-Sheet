@@ -42,7 +42,7 @@ export default function Character() {
   return (
     <>
       <Aside boxClass="character">
-        <Portrait life={12} sanity={96} mana={32} name="Aoi Akuma" />
+        <Portrait life={12} sanity={16} mana={32} shield={7} name="Aoi Akuma" />
         <section className="character__atributes">
           <h2 className="character__atributes__title">Atributos</h2>
           <div className="character__atributes__item__container">
